@@ -1,0 +1,15 @@
+[workspace]
+members = [
+  "programs/missing_signer",
+  "programs/account_relationship",
+  "programs/pda_authority",
+  "programs/unsafe_arithmetic",
+  "programs/cpi_confused_deputy",
+]
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
+
+[scripts]
+test = "yarn mocha -t 1000000 tests/*.ts"
